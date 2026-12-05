@@ -30,7 +30,7 @@ import numpy as np
 import pandas as pd
 import torch
 from torch import nn
-from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
+from torch.utils.data import DataLoader, TensorDataset
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -38,6 +38,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from bearing_rul.features.fixed_features import (  # noqa: E402
     FEATURE_NAMES, FEATURE_SET_SHA256, FEATURE_SET_VERSION,
 )
+from bearing_rul.data.window_sampling import bearing_sampler  # noqa: E402
 from bearing_rul.models.gru import GRURegressor  # noqa: E402
 from bearing_rul.models.lstm import LSTMRegressor  # noqa: E402
 
@@ -230,13 +231,7 @@ def fit_one(x_train: np.ndarray, y_train: np.ndarray, b_train: np.ndarray,
     model = MODELS[model_name](input_size=FEATURE_COUNT, hidden_size=hidden, num_layers=1,
                                output_activation=output_activation)
     target_scale = max(float(np.quantile(y_train, 0.95)), 1.0)
-    counts = pd.Series(b_train).value_counts()
-    weights = pd.Series(b_train).map(lambda key: 1.0 / counts[key]).to_numpy(dtype=float)
-    sampler = WeightedRandomSampler(
-        weights=torch.as_tensor(weights, dtype=torch.double),
-        num_samples=len(weights), replacement=True,
-        generator=torch.Generator().manual_seed(seed),
-    )
+    sampler = bearing_sampler(b_train, seed)
     loader = DataLoader(
         TensorDataset(torch.from_numpy(x_train), torch.from_numpy((y_train / target_scale).reshape(-1, 1))),
         batch_size=batch_size, sampler=sampler,

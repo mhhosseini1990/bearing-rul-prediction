@@ -1,0 +1,737 @@
+{
+  "protocol": "fixed48_direct_rul_lobo_v1",
+  "matrix_sha256": "fbf72964bd7acbca9e96d3682d7edeab487ad121cb1473450721c4b2c2c74174",
+  "feature_registry_sha256": "18692d899aafd55be58a5a01fd66892c2b7f8cb8e1bdad75d2f09a34deaf2b0f",
+  "models": [
+    "lstm",
+    "gru"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "sequence_lengths": [
+    10,
+    20,
+    30
+  ],
+  "bearings": [
+    {
+      "bearing_id": "PRONOSTIA:Bearing1_1",
+      "dataset_source": "PRONOSTIA",
+      "condition": "condition_1"
+    },
+    {
+      "bearing_id": "PRONOSTIA:Bearing1_2",
+      "dataset_source": "PRONOSTIA",
+      "condition": "condition_1"
+    },
+    {
+      "bearing_id": "PRONOSTIA:Bearing2_1",
+      "dataset_source": "PRONOSTIA",
+      "condition": "condition_2"
+    },
+    {
+      "bearing_id": "PRONOSTIA:Bearing2_2",
+      "dataset_source": "PRONOSTIA",
+      "condition": "condition_2"
+    },
+    {
+      "bearing_id": "PRONOSTIA:Bearing3_1",
+      "dataset_source": "PRONOSTIA",
+      "condition": "condition_3"
+    },
+    {
+      "bearing_id": "PRONOSTIA:Bearing3_2",
+      "dataset_source": "PRONOSTIA",
+      "condition": "condition_3"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing1_1",
+      "dataset_source": "XJTU-SY",
+      "condition": "35Hz12kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing1_2",
+      "dataset_source": "XJTU-SY",
+      "condition": "35Hz12kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing1_3",
+      "dataset_source": "XJTU-SY",
+      "condition": "35Hz12kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing1_4",
+      "dataset_source": "XJTU-SY",
+      "condition": "35Hz12kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing1_5",
+      "dataset_source": "XJTU-SY",
+      "condition": "35Hz12kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing2_1",
+      "dataset_source": "XJTU-SY",
+      "condition": "37.5Hz11kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing2_2",
+      "dataset_source": "XJTU-SY",
+      "condition": "37.5Hz11kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing2_3",
+      "dataset_source": "XJTU-SY",
+      "condition": "37.5Hz11kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing2_4",
+      "dataset_source": "XJTU-SY",
+      "condition": "37.5Hz11kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing2_5",
+      "dataset_source": "XJTU-SY",
+      "condition": "37.5Hz11kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing3_1",
+      "dataset_source": "XJTU-SY",
+      "condition": "40Hz10kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing3_2",
+      "dataset_source": "XJTU-SY",
+      "condition": "40Hz10kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing3_3",
+      "dataset_source": "XJTU-SY",
+      "condition": "40Hz10kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing3_4",
+      "dataset_source": "XJTU-SY",
+      "condition": "40Hz10kN"
+    },
+    {
+      "bearing_id": "XJTU-SY:Bearing3_5",
+      "dataset_source": "XJTU-SY",
+      "condition": "40Hz10kN"
+    }
+  ],
+  "folds": {
+    "fold_01": {
+      "train": [
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_1",
+        "XJTU-SY:Bearing1_1"
+      ],
+      "test": [
+        "PRONOSTIA:Bearing1_1"
+      ]
+    },
+    "fold_02": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_2",
+        "XJTU-SY:Bearing1_2"
+      ],
+      "test": [
+        "PRONOSTIA:Bearing1_2"
+      ]
+    },
+    "fold_03": {
+      "train": [
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_1",
+        "XJTU-SY:Bearing1_3"
+      ],
+      "test": [
+        "PRONOSTIA:Bearing2_1"
+      ]
+    },
+    "fold_04": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_2",
+        "XJTU-SY:Bearing1_4"
+      ],
+      "test": [
+        "PRONOSTIA:Bearing2_2"
+      ]
+    },
+    "fold_05": {
+      "train": [
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_1",
+        "XJTU-SY:Bearing1_5"
+      ],
+      "test": [
+        "PRONOSTIA:Bearing3_1"
+      ]
+    },
+    "fold_06": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_2",
+        "XJTU-SY:Bearing2_1"
+      ],
+      "test": [
+        "PRONOSTIA:Bearing3_2"
+      ]
+    },
+    "fold_07": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing2_2"
+      ],
+      "test": [
+        "XJTU-SY:Bearing1_1"
+      ]
+    },
+    "fold_08": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing2_3"
+      ],
+      "test": [
+        "XJTU-SY:Bearing1_2"
+      ]
+    },
+    "fold_09": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_1",
+        "XJTU-SY:Bearing2_4"
+      ],
+      "test": [
+        "XJTU-SY:Bearing1_3"
+      ]
+    },
+    "fold_10": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_2",
+        "XJTU-SY:Bearing2_5"
+      ],
+      "test": [
+        "XJTU-SY:Bearing1_4"
+      ]
+    },
+    "fold_11": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing3_1"
+      ],
+      "test": [
+        "XJTU-SY:Bearing1_5"
+      ]
+    },
+    "fold_12": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing3_2"
+      ],
+      "test": [
+        "XJTU-SY:Bearing2_1"
+      ]
+    },
+    "fold_13": {
+      "train": [
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_1",
+        "XJTU-SY:Bearing3_3"
+      ],
+      "test": [
+        "XJTU-SY:Bearing2_2"
+      ]
+    },
+    "fold_14": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_2",
+        "XJTU-SY:Bearing3_4"
+      ],
+      "test": [
+        "XJTU-SY:Bearing2_3"
+      ]
+    },
+    "fold_15": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_1",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "test": [
+        "XJTU-SY:Bearing2_4"
+      ]
+    },
+    "fold_16": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_2",
+        "XJTU-SY:Bearing1_1"
+      ],
+      "test": [
+        "XJTU-SY:Bearing2_5"
+      ]
+    },
+    "fold_17": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing1_2"
+      ],
+      "test": [
+        "XJTU-SY:Bearing3_1"
+      ]
+    },
+    "fold_18": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_3"
+      ],
+      "test": [
+        "XJTU-SY:Bearing3_2"
+      ]
+    },
+    "fold_19": {
+      "train": [
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_4",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_1",
+        "XJTU-SY:Bearing1_4"
+      ],
+      "test": [
+        "XJTU-SY:Bearing3_3"
+      ]
+    },
+    "fold_20": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing2_1",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing2_1",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_5"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing1_2",
+        "XJTU-SY:Bearing1_5"
+      ],
+      "test": [
+        "XJTU-SY:Bearing3_4"
+      ]
+    },
+    "fold_21": {
+      "train": [
+        "PRONOSTIA:Bearing1_1",
+        "PRONOSTIA:Bearing1_2",
+        "PRONOSTIA:Bearing2_2",
+        "PRONOSTIA:Bearing3_1",
+        "PRONOSTIA:Bearing3_2",
+        "XJTU-SY:Bearing1_1",
+        "XJTU-SY:Bearing1_2",
+        "XJTU-SY:Bearing1_3",
+        "XJTU-SY:Bearing1_4",
+        "XJTU-SY:Bearing1_5",
+        "XJTU-SY:Bearing2_2",
+        "XJTU-SY:Bearing2_3",
+        "XJTU-SY:Bearing2_4",
+        "XJTU-SY:Bearing2_5",
+        "XJTU-SY:Bearing3_1",
+        "XJTU-SY:Bearing3_2",
+        "XJTU-SY:Bearing3_3",
+        "XJTU-SY:Bearing3_4"
+      ],
+      "val": [
+        "PRONOSTIA:Bearing2_1",
+        "XJTU-SY:Bearing2_1"
+      ],
+      "test": [
+        "XJTU-SY:Bearing3_5"
+      ]
+    }
+  }
+}
