@@ -27,7 +27,7 @@ Thumbs.db
 # Generated model artifacts and results. Release evidence stays local unless
 # deliberately packaged with checksums.
 /outputs/**
-!/outputs/README.md
+!/outputs/README.txt
 !/outputs/figures/
 !/outputs/figures/.gitkeep
 !/outputs/metrics/
@@ -37,6 +37,7 @@ Thumbs.db
 
 # Logs and local settings
 *.log
+*.tmp
 .env
 .env.*
 !.env.example

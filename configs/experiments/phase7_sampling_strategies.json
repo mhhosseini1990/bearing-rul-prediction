@@ -1,0 +1,23 @@
+{
+  "treatment": "C",
+  "maximum_steps": 3840,
+  "evaluation_steps": 64,
+  "minimum_scoring_minute": 29,
+  "seeds": [42, 123, 2026],
+  "rul_quantiles": [0.50, 0.75, 0.90, 0.95],
+  "rul_target_masses": [0.25, 0.25, 0.20, 0.15, 0.15],
+  "rul_ratio_bounds": [0.5, 3.0],
+  "rul_max_window_ratio": 3.0,
+  "hybrid_bearing_fraction": 0.65,
+  "hybrid_max_window_ratio": 4.0,
+  "hybrid_max_bearing_mass": 0.16,
+  "validation_rul_edges_minutes": [30, 100, 500, 1000],
+  "high_rul_minutes": 500,
+  "low_rul_minutes": 100,
+  "near_endpoint_minutes": 30,
+  "confirmation_min_relative_mae_gain": 0.02,
+  "short_bearing_relative_mae_tolerance": 0.10,
+  "absolute_mae_tolerance_minutes": 5,
+  "seed_sd_relative_tolerance": 0.20,
+  "seed_sd_absolute_tolerance_minutes": 5
+}

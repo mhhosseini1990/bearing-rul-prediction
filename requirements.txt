@@ -1,6 +1,7 @@
 # Data processing
 numpy>=1.24,<3
 pandas>=2.0,<3
+scikit-learn>=1.2
 
 # Wavelet feature extraction
 PyWavelets>=1.5
@@ -9,10 +10,11 @@ PyWavelets>=1.5
 torch>=2.2
 
 # Visualization
+matplotlib>=3.7
 plotly>=5.18
 
 # Interactive dashboard
-streamlit>=1.35
+streamlit>=1.67,<2
 
 # Testing
-pytest>=7.4
+pytest>=8,<10

@@ -1,0 +1,18 @@
+# Preserve checkout bytes used by the frozen experiment identities.
+/configs/datasets/fixed48.yaml text eol=lf
+/configs/models/recurrent.yaml text eol=lf
+/configs/experiments/final.yaml text eol=lf
+/configs/experiments/integrated_lobo.json text eol=crlf
+/configs/experiments/phase5_initial_training.json text eol=lf
+/configs/experiments/phase6_controlled_optimization.json text eol=lf
+/configs/experiments/phase7_sampling_strategies.json text eol=lf
+/configs/experiments/rul_prediction_application.json text eol=crlf
+/src/bearing_rul/features/fixed_features.py text eol=crlf
+/src/bearing_rul/models/lstm.py text eol=crlf
+/src/bearing_rul/models/gru.py text eol=crlf
+/src/bearing_rul/data/lobo_preprocessing.py text eol=lf
+/src/bearing_rul/data/window_sampling.py text eol=lf
+/src/bearing_rul/training/pilot_training.py text eol=lf
+/src/bearing_rul/training/step_training.py text eol=lf
+/src/bearing_rul/training/sampling_strategies.py text eol=lf
+/experiments/initial_training/run_training.py text eol=lf

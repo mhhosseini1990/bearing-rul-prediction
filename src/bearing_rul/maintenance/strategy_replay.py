@@ -7,6 +7,7 @@ row and scores that decision against the observed run-to-failure endpoint.
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
+from collections.abc import Mapping
 
 import numpy as np
 import pandas as pd
@@ -54,6 +55,8 @@ def replay_strategies(
     predictions: pd.DataFrame,
     policy: ReplayPolicy = ReplayPolicy(),
     costs: tuple[CostScenario, ...] = (CostScenario(),),
+    *,
+    recorded_endpoints: Mapping[str, float] | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Replay three policies on one causal prediction trajectory per bearing."""
     # Ground-truth RUL is deliberately not required.  Decisions use only the
@@ -69,8 +72,20 @@ def replay_strategies(
     for bearing, raw in predictions.groupby("bearing_id", sort=True):
         group = raw.sort_values("step").reset_index(drop=True)
         life = float(group["step"].max() * policy.inspection_cadence_minutes)
+        if recorded_endpoints is not None:
+            if bearing not in recorded_endpoints:
+                raise ValueError(f"Missing recorded endpoint for {bearing}")
+            endpoint = float(recorded_endpoints[bearing])
+            if not np.isfinite(endpoint) or endpoint < life:
+                raise ValueError(f"Recorded endpoint precedes an inspection for {bearing}")
+            life = endpoint
         for strategy in ("run_to_failure", "scheduled", "rul_based"):
             idx = _decision_row(group, strategy, policy)
+            if recorded_endpoints is not None and idx is not None:
+                # The endpoint is retrospective evidence only. A trigger at
+                # or after it cannot receive credit for preventive action.
+                if group.loc[idx, "step"] * policy.inspection_cadence_minutes >= life:
+                    idx = None
             decision_age = float(group.loc[idx, "step"] * policy.inspection_cadence_minutes) if idx is not None else np.nan
             lead = life - decision_age if idx is not None else 0.0
             failed = idx is None

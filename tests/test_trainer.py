@@ -7,7 +7,7 @@ import pytest
 import torch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-import run_final_experiment as final  # noqa: E402
+from experiments.baseline import train_models as final  # noqa: E402
 import train  # noqa: E402
 
 

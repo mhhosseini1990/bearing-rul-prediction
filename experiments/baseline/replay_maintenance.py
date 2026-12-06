@@ -2,12 +2,10 @@
 from __future__ import annotations
 import argparse
 import json
-import sys
 from dataclasses import asdict
 from pathlib import Path
 import pandas as pd
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
+from experiments import ROOT
 from bearing_rul.maintenance import CostScenario, ReplayPolicy, replay_strategies  # noqa: E402
 
 

@@ -41,6 +41,8 @@ def test_invalid_source_is_rejected():
 
 
 def test_canonical_csv_and_manifest_match_verified_contract():
+    if not CSV.exists() and not MANIFEST.exists():
+        pytest.skip("The canonical XJTU-SY matrix and manifest are local artifacts")
     digest = hashlib.sha256(CSV.read_bytes()).hexdigest()
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     frame = pd.read_csv(CSV)

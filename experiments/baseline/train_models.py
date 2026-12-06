@@ -9,16 +9,14 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-import train as core  # noqa: E402
+from experiments import ROOT
+from scripts import train as core
 
 SEQUENCE_BY_FOLD = {"fold_1": 10, "fold_2": 30, "fold_3": 30, "fold_4": 10, "fold_5": 10}
 COMMON_MIN_STEP = 29
