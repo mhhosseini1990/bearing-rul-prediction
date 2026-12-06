@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "algorithm": "sha256",
+  "paths_relative_to": "repository root",
+  "scope": "Application runtime and optional historical evidence; raw data and experiment reproduction artifacts are retained separately.",
+  "groups": {
+    "prediction": [
+      {
+        "path": "configs/experiments/rul_prediction_application.json",
+        "size_bytes": 4901,
+        "sha256": "8c08adfbd3e7736ceb08c10beb12f95ac4ccc96318f8a2ae51b610542a55fd1b"
+      },
+      {
+        "path": "outputs/phase_8/RUN_CONFIG.json",
+        "size_bytes": 22622,
+        "sha256": "5b01d80fe38ebda87d8fe3ec205532f1f0f7437129d621ab42d40f86aad71c39"
+      },
+      {
+        "path": "outputs/phase_8/runs/fold_01/gru/seed_42/checkpoint.pt",
+        "size_bytes": 39545,
+        "sha256": "f538dfae8e2670756cf55c351ca6bbc810c361860883143d12a62f0073e6442e"
+      },
+      {
+        "path": "outputs/phase_8/runs/fold_01/gru/seed_42/scalers.json",
+        "size_bytes": 4937,
+        "sha256": "dad2120fb862fb3e2d1348c7be09f36778e591d33d40f888f1ca7661e6748f62"
+      },
+      {
+        "path": "outputs/phase_8/runs/fold_01/lstm/seed_42/checkpoint.pt",
+        "size_bytes": 50105,
+        "sha256": "c69934dc3336e5303b653bfb4b40769f023e79fbca75134b67717dcd55aba9e8"
+      },
+      {
+        "path": "outputs/phase_8/runs/fold_01/lstm/seed_42/scalers.json",
+        "size_bytes": 4949,
+        "sha256": "45d239d512f4d1359955c0fb3e974c3cc87d842a8ee2c36a70a76ab063728546"
+      }
+    ],
+    "research": [
+      {
+        "path": "data/processed/phase_1_4/DATASET_MANIFEST.csv",
+        "size_bytes": 3377,
+        "sha256": "feb7f7e2738a775478e1835ea6bab0a02211a10045a604e6d64b174601277720"
+      },
+      {
+        "path": "outputs/phase_8/VALIDATION_SUMMARY.csv",
+        "size_bytes": 261,
+        "sha256": "872bbb7f25b853e530315daea3240b9bab9be47fa451f9f61c2ade93187789fa"
+      },
+      {
+        "path": "outputs/phase_9/BENCHMARK_NEURAL_COMPARISON.csv",
+        "size_bytes": 33593,
+        "sha256": "08d6115484f26c685f1c5244c725900e5a41ca73397389cf41aab9438a959c50"
+      },
+      {
+        "path": "outputs/phase_9/DASHBOARD_DATA_CONTRACT.json",
+        "size_bytes": 2092,
+        "sha256": "47fa4c3bcec01bfb347926e7d38ed74b69b29106be32101c74917ec787b1ea16"
+      },
+      {
+        "path": "outputs/phase_9/DATASET_LEVEL_RESULTS.csv",
+        "size_bytes": 3372,
+        "sha256": "d0a40064e9bb7d9aa4b545d25c6541b9849cbd0b2429ff3a32d55e081754429f"
+      },
+      {
+        "path": "outputs/phase_9/FINAL_OUTER_TEST_RESULTS.csv",
+        "size_bytes": 1738,
+        "sha256": "2cd60b080113e08937ac733a55c13cd0e412f0b22bfa63ba28bda5f63b8a3b16"
+      },
+      {
+        "path": "outputs/phase_9/FINAL_RESULTS_SUMMARY.json",
+        "size_bytes": 17995,
+        "sha256": "ec85b0dcf7713f7fb77a1e3a1729c0dc6e4ad00d488c63cdfcf5c200d67d7480"
+      },
+      {
+        "path": "outputs/phase_9/HISTORICAL_BASELINE_COMPARISON.csv",
+        "size_bytes": 22220,
+        "sha256": "d86f6ed53a3792b66fe424d65e511902aa580224364172efa282a69a49f447b4"
+      },
+      {
+        "path": "outputs/phase_9/LATE_LIFE_ERROR_ANALYSIS.csv",
+        "size_bytes": 23775,
+        "sha256": "20578758eabe8637f2a8065d0f4d24a14035ab6c61aa68a17895760b61beacef"
+      },
+      {
+        "path": "outputs/phase_9/METRIC_VERIFICATION.json",
+        "size_bytes": 2088,
+        "sha256": "1d016caaa00ab992021dbf71d1bd29f241096461a761ee243402beaec60c50f9"
+      },
+      {
+        "path": "outputs/phase_9/OPERATING_CONDITION_RESULTS.csv",
+        "size_bytes": 10486,
+        "sha256": "e88a161a187bd9da6d44b193f2325243bb66ec9e4736d8fbee67b28058ae527c"
+      },
+      {
+        "path": "outputs/phase_9/OUTER_TEST_PREDICTIONS.csv",
+        "size_bytes": 9991563,
+        "sha256": "dddb3e71a8abae196f4182c01fd78f1059099003c8fa84d1a6af6fb2f877da74"
+      },
+      {
+        "path": "outputs/phase_9/PER_BEARING_TEST_RESULTS.csv",
+        "size_bytes": 32725,
+        "sha256": "fdb9292970f7be4094e9ea245b1e2a3dc1e3184e1216b5ba720eb98c8a5ff556"
+      },
+      {
+        "path": "outputs/phase_9/PREDICTION_BIAS_ANALYSIS.csv",
+        "size_bytes": 32694,
+        "sha256": "243e9b7fb83a0edddeb61193a10404706f9fddcabe52b5b611e178284d314ce2"
+      },
+      {
+        "path": "outputs/phase_9/SCORING_ALIGNMENT.csv",
+        "size_bytes": 6531,
+        "sha256": "ffab0575f99f435752113e9755142e1b45e146901810426dd30f641ecd9c26b8"
+      },
+      {
+        "path": "outputs/phase_9/SEED_STABILITY_RESULTS.csv",
+        "size_bytes": 21269,
+        "sha256": "d0b87e38695a0969a0e9363a5cd23b75c9b85f3061c57afb80da23b209af2c0d"
+      },
+      {
+        "path": "outputs/phase_9/STATISTICAL_BENCHMARK_PREDICTIONS.csv",
+        "size_bytes": 1032763,
+        "sha256": "476de39faec38e39569b0b3baa24634cc5172e0b7dd8cd52a4aca6c39e2e2ad9"
+      },
+      {
+        "path": "outputs/phase_9/STATISTICAL_BENCHMARK_RESULTS.csv",
+        "size_bytes": 7182,
+        "sha256": "8738b7b36c1502745a66d0f4bd884afa5eb0eccb0f1a00e5e9a88c90370e543c"
+      }
+    ],
+    "examples": [
+      {
+        "path": "outputs/phase_10/examples/example_pronostia_bearing.csv",
+        "size_bytes": 892317,
+        "sha256": "7241b4f99b31cfcc98fd47c4f62dc7b7df1a37c6446c7630ded7504bc7b06dd6"
+      },
+      {
+        "path": "outputs/phase_10/examples/example_xjtu_bearing.csv",
+        "size_bytes": 2220188,
+        "sha256": "353de88e85379ec5f55669a4e04d6bd5e39f8e21dd03766371322c8aad31eeb9"
+      }
+    ],
+    "report_downloads": [
+      {
+        "path": "docs/literature/FEATURE_REFERENCES.txt",
+        "size_bytes": 2257,
+        "sha256": "8259977112513fd945f0c22953e48237c59cadfecdfc511dd604522f87f04857"
+      },
+      {
+        "path": "docs/literature/LITERATURE_METHOD_COMPARISON.txt",
+        "size_bytes": 4924,
+        "sha256": "cb5c906da74bb146b37f85a9fe3ffecf9f99707a0c8b792a033be1c52644f7f7"
+      },
+      {
+        "path": "docs/phase_1_4/BASELINE_SNAPSHOT.txt",
+        "size_bytes": 2785,
+        "sha256": "56b69600003eec9c352ec07caedfa4c3b63aec80e5990bc0dfb619ad5f258ffa"
+      },
+      {
+        "path": "docs/phase_1_4/DATASET_INTEGRATION_REPORT.txt",
+        "size_bytes": 5665,
+        "sha256": "0423de22a69cb1c5f42a158034e433434c85baffd6e3c7c3972963fad4651d7e"
+      },
+      {
+        "path": "docs/phase_1_4/FEATURE_COMPATIBILITY_REPORT.txt",
+        "size_bytes": 2271,
+        "sha256": "a06bc066c089b66dc3870532ece0f1edbbc4d4fc9e84e471bd0b72804ad619c9"
+      },
+      {
+        "path": "docs/phase_1_4/LOBO_SPLIT_REPORT.txt",
+        "size_bytes": 2003,
+        "sha256": "7012e28b77cd85eb79e3d98a8d60a82fed61fc116cf38c53d3c6c90b153317c8"
+      },
+      {
+        "path": "docs/phase_1_4/PREPROCESSING_VALIDATION_REPORT.txt",
+        "size_bytes": 3113,
+        "sha256": "e3234e58872f9daed7948000ab91bee40ee7fba43950961c884d41282009fa26"
+      },
+      {
+        "path": "outputs/phase_10/LIVE_DEMO_GUIDE.txt",
+        "size_bytes": 2196,
+        "sha256": "d54cdfd4ff5be147d82275467c66b0ae78353fc9c6de2f8381a3311e617579db"
+      },
+      {
+        "path": "outputs/phase_10/PHASE_10_FINAL_APPLICATION_REPORT.txt",
+        "size_bytes": 4480,
+        "sha256": "e1a350684d7490e2702f9bfdc3c20d9553e39c60c23ae15f8cfd3eb94bc26d5d"
+      },
+      {
+        "path": "outputs/phase_10/STANDARD_CSV_FORMAT.txt",
+        "size_bytes": 2242,
+        "sha256": "35507d345f7c4165aa9651e74bd5c792d8ab7894f3a3dee0425e4abb0bab1c83"
+      },
+      {
+        "path": "outputs/phase_5/PHASE_5_INITIAL_TRAINING_REPORT.txt",
+        "size_bytes": 10621,
+        "sha256": "30e176f7cf7730c8a9af2e9e4fb80786a0a978f01f507ac39bd0ab3b2f714886"
+      },
+      {
+        "path": "outputs/phase_6/PHASE_6_CONTROLLED_OPTIMIZATION_REPORT.txt",
+        "size_bytes": 15696,
+        "sha256": "c83b4e5595c330ebe6d106cf95c2fd41083552131ceafc9403fa08e7e5103e2a"
+      },
+      {
+        "path": "outputs/phase_7/PHASE_7_TRAINING_STRATEGY_REPORT.txt",
+        "size_bytes": 13559,
+        "sha256": "5adb4df1ab5dfff2d7637380337d968feacc84d409c009a9d14932c02469916c"
+      },
+      {
+        "path": "outputs/phase_8/PHASE_8_FINAL_TRAINING_REPORT.txt",
+        "size_bytes": 6913,
+        "sha256": "bbb762b826b2c84d45797914806027d9373e80ef2d6cc9247107ed7a48226072"
+      },
+      {
+        "path": "outputs/phase_9/PHASE_9_FINAL_EVALUATION_REPORT.txt",
+        "size_bytes": 12692,
+        "sha256": "64b86455a7eeee546ebe50cc8fbcada52d07a335a3922f31162fce5873d75b7f"
+      }
+    ],
+    "historical_evidence": [
+      {
+        "path": "data/processed/xjtu_fixed_features_48.csv",
+        "size_bytes": 8965089,
+        "sha256": "d72fb0c3d05badf455ccf9cc0aceac5a898d7d30b7c13e424feacc669420451d"
+      },
+      {
+        "path": "outputs/final/maintenance_replay/strategy_summary.csv",
+        "size_bytes": 960,
+        "sha256": "dd11626443ec6ec7b93c58a71f96a96e8778f0fc5d4e3c1fc6faa76d6fc1f352"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/LIMITATIONS.txt",
+        "size_bytes": 270,
+        "sha256": "788000c8519db4e78c9e02a6b8fb4fb08acf12b0f036163f6a2c0a17ec16bdc1"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_1__gru__seed123.pt",
+        "size_bytes": 39253,
+        "sha256": "84f52e030051c380c876c6417e5c3ee486953a174115dcab800b74a175354ca3"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_1__gru__seed2026.pt",
+        "size_bytes": 39521,
+        "sha256": "3965b07a9ade8e177fa79134af5702e8dd8f3fa3d679f8bed1d421e3f1215d43"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_1__gru__seed42.pt",
+        "size_bytes": 39113,
+        "sha256": "c993a657fa575b1e2d57eb96e4e6b8515eb1e0473e4296c1a3b5a36ad4a8d91f"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_1__lstm__seed123.pt",
+        "size_bytes": 49569,
+        "sha256": "e683a114c72d99402302a1a7971d57577f511bdb5c6fd03d56394a968f90d81c"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_1__lstm__seed2026.pt",
+        "size_bytes": 49965,
+        "sha256": "ac1e2fa48ac7ee40f1cb49e533c57567abc701efc2915f48fc0f4f3e96c017b9"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_1__lstm__seed42.pt",
+        "size_bytes": 49685,
+        "sha256": "98e34d9d0c1e4abe34e2ea8ba3d42599188d694d749f58007871af76984d608e"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_2__gru__seed123.pt",
+        "size_bytes": 38869,
+        "sha256": "405abf07acaa01fd59ced9ba0bb3dc2156b06ff91f68e703dc436358ea95f1f5"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_2__gru__seed2026.pt",
+        "size_bytes": 38881,
+        "sha256": "5cfe64b7ae7635e2c9b01574cfb66b864e4e22b5ccf8376520da41f56f911a2a"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_2__gru__seed42.pt",
+        "size_bytes": 38857,
+        "sha256": "bf0d55451b7510663f8d856f3edec4ed759428a66d6c705829b43ae7f9521bee"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_2__lstm__seed123.pt",
+        "size_bytes": 49377,
+        "sha256": "eaa80cf7268a7280d80f579c851d836e3b460893db15afe99023d7a02696bc4d"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_2__lstm__seed2026.pt",
+        "size_bytes": 49389,
+        "sha256": "9bd4533e843fd256e308c18d70bf29c843be512ef713dbac460601014140c93f"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_2__lstm__seed42.pt",
+        "size_bytes": 49365,
+        "sha256": "7bd00fbdbd2fbb16dc943d0ec56e46b3a7b17960e3632409a12b9e3ab7e3fbf2"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_3__gru__seed123.pt",
+        "size_bytes": 38933,
+        "sha256": "0ee0467fe873b0263811cb03177ab2e2591036402f98fd5391f5b66ac1ce6bad"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_3__gru__seed2026.pt",
+        "size_bytes": 38881,
+        "sha256": "14a92f231dc8566bdd90beacf1155fb770d0702baf8742bb9f6362f250fff700"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_3__gru__seed42.pt",
+        "size_bytes": 39113,
+        "sha256": "dd888c69f69d3430d7eb47ff4dd9409bbc9ebaa7858398226dddd9efc270f164"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_3__lstm__seed123.pt",
+        "size_bytes": 49633,
+        "sha256": "d251456d03479a9608fc0e0c5966e7b3bd23976118b659f75f225d492eb28d11"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_3__lstm__seed2026.pt",
+        "size_bytes": 50349,
+        "sha256": "96022857bc0d12036b6fe683051ef7d42d44f5fdfc8ed878780015efc2b33c37"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_3__lstm__seed42.pt",
+        "size_bytes": 50069,
+        "sha256": "5d413fcda2d42183eed7b3e7ad2124dc0ce9f437e4434ca17ff77290825ba9ea"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_4__gru__seed123.pt",
+        "size_bytes": 39253,
+        "sha256": "8f0b5899d41c94c127fcd22aad04de59f233eafea420b99fcc27a518fe7a5569"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_4__gru__seed2026.pt",
+        "size_bytes": 39841,
+        "sha256": "2ae0ca39da673ba63617f46b313d63efd7bf0278fff5620f371d7453fd9f6f27"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_4__gru__seed42.pt",
+        "size_bytes": 39497,
+        "sha256": "11d4d6bce81719271731378d2cb553a85a73ba2ce4c43beeb1774de2a477cdcb"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_4__lstm__seed123.pt",
+        "size_bytes": 49953,
+        "sha256": "8ae108d1b92153725913768737ed8e7562a0a409960e4d77d381e994bcd35953"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_4__lstm__seed2026.pt",
+        "size_bytes": 49773,
+        "sha256": "7cb3aa7b35dceea4bb5bdc077a48ec3d174453523bfe07c52fbacd0c4ea109a8"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_4__lstm__seed42.pt",
+        "size_bytes": 49941,
+        "sha256": "f5adc488e39fee51b495e01e728283cce1a0d63a524eceed3faa176e6f17b601"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_5__gru__seed123.pt",
+        "size_bytes": 39381,
+        "sha256": "a6b29ba069428f4091c8d1b41ec355fcb8fb6079ad299ff0bfb421d712030828"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_5__gru__seed2026.pt",
+        "size_bytes": 39265,
+        "sha256": "3cf3f3c5b0a798e2c7f34580a16bd5101af5f328b683648a2c3d50610f6e7292"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_5__gru__seed42.pt",
+        "size_bytes": 39305,
+        "sha256": "f4e59da9649936aeca69baaa4f5379c5aacdf4afb58cb7ddbe69cdf942817059"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_5__lstm__seed123.pt",
+        "size_bytes": 49633,
+        "sha256": "d23ee31a15c3d3a011c41b583cf070cfce34d59a9ab8ec18a09f4fdcc327c7bc"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_5__lstm__seed2026.pt",
+        "size_bytes": 49965,
+        "sha256": "097959cdfb31c7c165fcd55526db5d1e2c10c6347be5bc3433ee278ab7c8f707"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/checkpoints/fold_5__lstm__seed42.pt",
+        "size_bytes": 49813,
+        "sha256": "b01ff8539212ebf060239a5671579a7d66c07a159dbbe3b00295f3dbfbeeb802"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/learning_curves.csv",
+        "size_bytes": 36749,
+        "sha256": "866bb2ed36b7d0f03df6ae522a186eb3450f433f8c8f913c7c56b717ae5f955f"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/model_summary.csv",
+        "size_bytes": 259,
+        "sha256": "abd3f62a2199ae5d35924f61f1aeb2d826598123dbb9b77a03b14474b1a629ec"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/paired_bearing_comparison.csv",
+        "size_bytes": 3739,
+        "sha256": "cac5dffab074cec57f2393bc97d41e9f41280fc084ceb233b92c0f95c6affa54"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/per_bearing_metrics.csv",
+        "size_bytes": 7108,
+        "sha256": "703c609af12bb6ab12293f87561a28f35282aa46325cc642bf4de533e16264b9"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/per_condition_metrics.csv",
+        "size_bytes": 1117,
+        "sha256": "19d177a1366bf0cdff6872af78910b340548136f85714c68f76d1e1a70fa2128"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/per_fold_metrics.csv",
+        "size_bytes": 1711,
+        "sha256": "ec4ea672cccffb0857e3cc3fd44d3e20da4e960bfc8b7684e2dc821d47568c9f"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/per_run_summary.csv",
+        "size_bytes": 2448,
+        "sha256": "c0ee02437f6c6f224445cb621ad30c178563132cc8b38a4a0504aaa6832d7904"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/predictions_common_range.csv",
+        "size_bytes": 3006388,
+        "sha256": "fa041edbc4882b1eeb1025a083ceb9e54e40569a9a1d86b66ab1876fe55440c6"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/predictions_raw.csv",
+        "size_bytes": 3066480,
+        "sha256": "057c23ef3d49c456d260a5b29b89ac20677a5b0ec9ca6fb6cb235964ee23ac34"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/run_config.json",
+        "size_bytes": 3287,
+        "sha256": "14ba07c3d36df183ac429c1c15b7fc5959a6d06bcd8fffdcda122442f60e0f9f"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/split_manifest.json",
+        "size_bytes": 2008,
+        "sha256": "33eec45cbff0db2123f2f2d72c44452cd0e999d00cca2d113614bf765b87de7d"
+      },
+      {
+        "path": "outputs/final/model/fixed48_direct_final/summary_by_seed.csv",
+        "size_bytes": 354,
+        "sha256": "68bd7663d5c33b024cdb6527046446a4078201270dd557c5b31cfb5989dae5a3"
+      }
+    ]
+  }
+}

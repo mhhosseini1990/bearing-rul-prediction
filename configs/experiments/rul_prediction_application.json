@@ -1,0 +1,90 @@
+{
+  "selection_policy": "Use the lexicographically first Phase 8 outer fold and lowest predefined seed. For internal XJTU-SY verification only, use the lexicographically first fold reserving an XJTU-SY bearing and the same seed. No evaluation metrics enter selection.",
+  "feature_registry_sha256": "18692d899aafd55be58a5a01fd66892c2b7f8cb8e1bdad75d2f09a34deaf2b0f",
+  "checkpoint_pairs": {
+    "default": {
+      "gru": {
+        "fold": "fold_01",
+        "model": "gru",
+        "seed": 42,
+        "sampler": "A",
+        "device": "cpu",
+        "checkpoint": "runs/fold_01/gru/seed_42/checkpoint.pt",
+        "checkpoint_sha256": "f538dfae8e2670756cf55c351ca6bbc810c361860883143d12a62f0073e6442e",
+        "scalers": "runs/fold_01/gru/seed_42/scalers.json",
+        "scalers_sha256": "dad2120fb862fb3e2d1348c7be09f36778e591d33d40f888f1ca7661e6748f62",
+        "fold_sha256": "b1d6b16477b232c95d52737e0efeb177b211db54dbc148fbbdaa79ebae2f40ea",
+        "settings_sha256": "6ece001d858814facaeb3a247fe4a30fabf4d2af0ff99ddadeb1b889f3a22a37",
+        "plan_sha256": "b8da9eea5c2a98297d3830b01dbcada31a10cb07fac3a409c73d9a4b10327f82",
+        "dataset_sha256": "fbf72964bd7acbca9e96d3682d7edeab487ad121cb1473450721c4b2c2c74174",
+        "feature_registry_sha256": "18692d899aafd55be58a5a01fd66892c2b7f8cb8e1bdad75d2f09a34deaf2b0f",
+        "outer_bearing_reserved": "PRONOSTIA:Bearing1_1",
+        "minimum_scoring_minute": 29,
+        "best_step": 3712,
+        "verification": "passed"
+      },
+      "lstm": {
+        "fold": "fold_01",
+        "model": "lstm",
+        "seed": 42,
+        "sampler": "A",
+        "device": "cpu",
+        "checkpoint": "runs/fold_01/lstm/seed_42/checkpoint.pt",
+        "checkpoint_sha256": "c69934dc3336e5303b653bfb4b40769f023e79fbca75134b67717dcd55aba9e8",
+        "scalers": "runs/fold_01/lstm/seed_42/scalers.json",
+        "scalers_sha256": "45d239d512f4d1359955c0fb3e974c3cc87d842a8ee2c36a70a76ab063728546",
+        "fold_sha256": "b1d6b16477b232c95d52737e0efeb177b211db54dbc148fbbdaa79ebae2f40ea",
+        "settings_sha256": "870ceeaaf9dc6220e4e68e2a870491d43fceb2426465ec3c8d49f3e593082b4a",
+        "plan_sha256": "b8da9eea5c2a98297d3830b01dbcada31a10cb07fac3a409c73d9a4b10327f82",
+        "dataset_sha256": "fbf72964bd7acbca9e96d3682d7edeab487ad121cb1473450721c4b2c2c74174",
+        "feature_registry_sha256": "18692d899aafd55be58a5a01fd66892c2b7f8cb8e1bdad75d2f09a34deaf2b0f",
+        "outer_bearing_reserved": "PRONOSTIA:Bearing1_1",
+        "minimum_scoring_minute": 29,
+        "best_step": 1920,
+        "verification": "passed"
+      }
+    },
+    "xjtu_verification": {
+      "gru": {
+        "fold": "fold_07",
+        "model": "gru",
+        "seed": 42,
+        "sampler": "A",
+        "device": "cpu",
+        "checkpoint": "runs/fold_07/gru/seed_42/checkpoint.pt",
+        "checkpoint_sha256": "f1b302dc12ba47ff43a49bdde2371a91e9350c681ed3861f53153560f80d9c3b",
+        "scalers": "runs/fold_07/gru/seed_42/scalers.json",
+        "scalers_sha256": "2333ded83ae1f6bae101bada10e2036aa39b9f6c11e1530695106f9e748a3968",
+        "fold_sha256": "25db735d640d300b53f6f6fa94ab0d43d3f223c168f53612d861ab844238cdad",
+        "settings_sha256": "6ece001d858814facaeb3a247fe4a30fabf4d2af0ff99ddadeb1b889f3a22a37",
+        "plan_sha256": "b8da9eea5c2a98297d3830b01dbcada31a10cb07fac3a409c73d9a4b10327f82",
+        "dataset_sha256": "fbf72964bd7acbca9e96d3682d7edeab487ad121cb1473450721c4b2c2c74174",
+        "feature_registry_sha256": "18692d899aafd55be58a5a01fd66892c2b7f8cb8e1bdad75d2f09a34deaf2b0f",
+        "outer_bearing_reserved": "XJTU-SY:Bearing1_1",
+        "minimum_scoring_minute": 29,
+        "best_step": 576,
+        "verification": "passed"
+      },
+      "lstm": {
+        "fold": "fold_07",
+        "model": "lstm",
+        "seed": 42,
+        "sampler": "A",
+        "device": "cpu",
+        "checkpoint": "runs/fold_07/lstm/seed_42/checkpoint.pt",
+        "checkpoint_sha256": "25eec67258b75f4b688e9c3b104e036c6ede3cc1b0e3387af9ef16c4a4457ce9",
+        "scalers": "runs/fold_07/lstm/seed_42/scalers.json",
+        "scalers_sha256": "c882c34cf8bece7245fa2a2df786fc3b1e5e5185b3317735b17984df23fb9730",
+        "fold_sha256": "25db735d640d300b53f6f6fa94ab0d43d3f223c168f53612d861ab844238cdad",
+        "settings_sha256": "870ceeaaf9dc6220e4e68e2a870491d43fceb2426465ec3c8d49f3e593082b4a",
+        "plan_sha256": "b8da9eea5c2a98297d3830b01dbcada31a10cb07fac3a409c73d9a4b10327f82",
+        "dataset_sha256": "fbf72964bd7acbca9e96d3682d7edeab487ad121cb1473450721c4b2c2c74174",
+        "feature_registry_sha256": "18692d899aafd55be58a5a01fd66892c2b7f8cb8e1bdad75d2f09a34deaf2b0f",
+        "outer_bearing_reserved": "XJTU-SY:Bearing1_1",
+        "minimum_scoring_minute": 29,
+        "best_step": 2560,
+        "verification": "passed"
+      }
+    }
+  }
+}

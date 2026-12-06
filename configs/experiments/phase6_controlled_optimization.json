@@ -1,0 +1,16 @@
+{
+  "seeds": [42, 123, 2026],
+  "reference_steps_per_interval": 64,
+  "matched_intervals": 20,
+  "search_minimum_intervals": 20,
+  "search_patience_intervals": 15,
+  "search_maximum_intervals": 60,
+  "maximum_screening_sequence_length": 30,
+  "plateau_scheduler": {
+    "factor": 0.5,
+    "patience": 4,
+    "min_lr": 0.00001
+  },
+  "treatment_comparison": "Exactly matched updates and sample draws at batch size 128",
+  "checkpoint_metric": "Lowest validation bearing-macro MAE in minutes, earliest tie"
+}

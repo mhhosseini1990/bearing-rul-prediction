@@ -8,7 +8,7 @@ First run (no training, no writes):
     python scripts/train.py --check-only
 
 Approved full training is orchestrated only by:
-    python scripts/run_final_experiment.py
+    python -m experiments.baseline.train_models
 
 Run only one model for a smoke test:
     python scripts/train.py --fold fold_1 --model gru --seed 42 --epochs 8

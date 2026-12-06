@@ -6,8 +6,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    subprocess.run([sys.executable, str(ROOT / "scripts/evaluate.py")], cwd=ROOT, check=True)
-    subprocess.run([sys.executable, str(ROOT / "scripts/run_maintenance_replay.py")], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "-m", "experiments.baseline.evaluate_models"], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "-m", "experiments.baseline.replay_maintenance"], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":

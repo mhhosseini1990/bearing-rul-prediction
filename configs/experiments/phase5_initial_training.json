@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "sequence_length": 20,
+  "hidden_size": 32,
+  "num_layers": 1,
+  "output_activation": "softplus",
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "loss": "Smooth L1",
+  "max_epochs": 40,
+  "min_epochs": 8,
+  "patience": 7,
+  "gradient_clip": 1.0,
+  "checkpoint_metric": "validation_bearing_macro_mae_minutes",
+  "training_sampler": "equal bearing probability, replacement, one draw per eligible training window per epoch",
+  "cpu_threads": 2,
+  "tiny_windows": 16,
+  "tiny_steps": 600,
+  "tiny_min_loss_reduction": 0.9
+}
